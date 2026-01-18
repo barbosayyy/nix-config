@@ -4,11 +4,11 @@
         nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
         home-manager.url = "github:nix-community/home-manager/release-24.11";
         home-manager.inputs.nixpkgs.follows = "nixpkgs";
-        hyprland.url = "github:hyprwm/Hyprland";
     };
 
-    outputs = { self, nixpkgs, nixpkgs-unstable, home-manager, hyprland, ... }@inputs:
+    outputs = { self, nixpkgs, nixpkgs-unstable, home-manager, ... }@inputs:
     let
+        lib = nixpkgs.lib;
         system = "x86_64-linux";
         pkgs = import nixpkgs {
             inherit system;
@@ -21,19 +21,18 @@
             config.allowUnfree = true;
         };
     in {
-        nixosConfigurations.shogun-desktop = nixpkgs.lib.nixosSystem {
+        nixosConfigurations.shogun-desktop = lib.nixosSystem {
             inherit system;
             inherit pkgs;
             modules = [
-                ./hardware-configuration.nix
                 ./hosts/shogun-desktop.nix
-                hyprland.nixosModules.default
                 home-manager.nixosModules.home-manager
                 {
                     home-manager.useGlobalPkgs = true;
                     home-manager.useUserPackages = true;
                     home-manager.users.shogun = import ./home/shogun/shogun.nix;
                     home-manager.extraSpecialArgs = {
+                        inherit unstable;
                         inherit pkgs;
                         inherit inputs;
                     };

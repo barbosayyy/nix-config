@@ -11,7 +11,6 @@
         obsidian
         unstable.rclone
         libreoffice
-        unstable.wine-discord-ipc-bridge
     ];
 
     wayland.windowManager.hyprland = {
