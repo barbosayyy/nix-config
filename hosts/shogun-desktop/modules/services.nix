@@ -11,8 +11,13 @@
             videoDrivers = ["nvidia"];
             layout = "pt";
             xkbVariant = "";
-            displayManager.gdm.enable = true;
-            desktopManager.gnome.enable = true;
+        };
+
+        sunshine = {
+            enable = true;
+            autoStart = true;
+            capSysAdmin = true;
+            openFirewall = true;
         };
 	};
 }

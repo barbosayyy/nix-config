@@ -26,8 +26,13 @@
       portalPackage = pkgs.xdg-desktop-portal-hyprland;
     };
 
+    thunar = {
+      enable = true;
+    };
+
     git.enable = true;
 
     zsh.enable = true;
+
   };
 }

@@ -4,15 +4,10 @@
   environment.systemPackages = with pkgs; [
     libevdev
     kbd
-		htop
-		neofetch
-		dunst
-		wget
-		vscode
-		brave
-		vesktop
-		wineWowPackages.waylandFull
-		winetricks
+    wget
     ripgrep
+	  htop
+    xdg-desktop-portal-gtk
+    xdg-desktop-portal-wlr
   ];
 }

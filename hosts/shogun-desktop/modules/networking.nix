@@ -1,6 +1,8 @@
 { config, pkgs, ... }:
 
 {
-  networking.hostName = "shogun-desktop";
-  networking.networkmanager.enable = true;
+  networking = {
+    hostName = "shogun-desktop";
+    networkmanager.enable = true;
+  };
 }
