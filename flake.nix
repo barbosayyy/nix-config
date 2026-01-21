@@ -19,13 +19,14 @@
         unstable = import nixpkgs-unstable {
             inherit system;
             config.allowUnfree = true;
+	        config.allowUnsupportedSystem = true;
         };
     in {
         nixosConfigurations.shogun-desktop = lib.nixosSystem {
             inherit system;
             inherit pkgs;
             modules = [
-                ./hosts/shogun-desktop.nix
+                ./hosts/shogun-desktop/shogun-desktop.nix
                 home-manager.nixosModules.home-manager
                 {
                     home-manager.useGlobalPkgs = true;

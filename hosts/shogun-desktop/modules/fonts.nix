@@ -1,10 +1,9 @@
-{ config, pkgs, ... }:
+{ config, lib, pkgs, ... }:
 
 {
   fonts.fontconfig.enable = true;
   fonts.packages = with pkgs; [
-    nerd-fonts.jetbrains-mono
-    nerd-fonts.mononoki
+    nerdfonts
     dejavu_fonts
     noto-fonts
     noto-fonts-cjk-sans

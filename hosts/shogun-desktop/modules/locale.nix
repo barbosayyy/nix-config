@@ -1,9 +1,9 @@
-{ pkgs, ... }:
+{ config, pkgs, ... }:
 
 {
   time.timeZone = "Europe/Lisbon";
 
-  il8n.defaultLocale = "pt_PT.UTF-8";
+  i18n.defaultLocale = "pt_PT.UTF-8";
 
 	i18n.extraLocaleSettings = {
 		LC_ADDRESS = "pt_PT.UTF-8";
@@ -17,5 +17,8 @@
 		LC_TIME = "pt_PT.UTF-8";
 	};
 
-  il8n.supportedLocales = "pt_PT.UTF-8";
+  i18n.supportedLocales = [
+	"pt_PT.UTF-8/UTF-8"
+  	"en_US.UTF-8/UTF-8"
+  ];
 }

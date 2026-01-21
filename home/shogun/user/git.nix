@@ -6,5 +6,5 @@ in
     programs.git = {
         userName = userName;
         userEmail = email;
-    }
+    };
 }
