@@ -18,7 +18,7 @@
 	};
 
   i18n.supportedLocales = [
-	"pt_PT.UTF-8/UTF-8"
+		"pt_PT.UTF-8/UTF-8"
   	"en_US.UTF-8/UTF-8"
   ];
 }

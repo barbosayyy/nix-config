@@ -33,7 +33,6 @@
                     home-manager.useUserPackages = true;
                     home-manager.users.shogun = import ./home/shogun/shogun.nix;
                     home-manager.extraSpecialArgs = {
-                        inherit unstable;
                         inherit pkgs;
                         inherit inputs;
                     };

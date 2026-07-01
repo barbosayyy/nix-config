@@ -3,7 +3,6 @@
 {
   fonts.fontconfig.enable = true;
   fonts.packages = with pkgs; [
-    nerdfonts
     dejavu_fonts
     noto-fonts
     noto-fonts-cjk-sans

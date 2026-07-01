@@ -1,4 +1,4 @@
-{ pkgs, unstable, ... }:
+{ config, pkgs, unstable, ... }:
 
 {
     home.packages = with pkgs; [
@@ -10,7 +10,7 @@
         winetricks
         obsidian
         libreoffice
-        unstable.wine-discord-ipc-bridge
         prismlauncher
+        spotify
     ];
 }

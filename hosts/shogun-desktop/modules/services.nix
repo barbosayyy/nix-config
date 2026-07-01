@@ -9,8 +9,8 @@
         xserver = {
             enable = true;
             videoDrivers = ["nvidia"];
-            xkb.layout = "pt";
-            xkb.variant = "";
+            xkb.layout = "us";
+            xkb.variant = "intl";
         };
 
         sunshine = {

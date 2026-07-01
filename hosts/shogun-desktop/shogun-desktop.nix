@@ -11,7 +11,6 @@
 	system.tools.nixos-option.enable = true;
 
 	console = {
-		keyMap = "pt-latin9";
 		useXkbConfig = true;
 	};
 
