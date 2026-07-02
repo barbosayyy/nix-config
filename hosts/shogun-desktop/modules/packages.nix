@@ -6,7 +6,7 @@
     kbd
     wget
     ripgrep
-	  htop
+    htop
     xdg-desktop-portal-gtk
     xdg-desktop-portal-wlr
   ];

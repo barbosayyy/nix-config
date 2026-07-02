@@ -1,9 +1,9 @@
 { ... }:
 
 {
-    imports = [
-        ./environment.nix
-        ./packages.nix
-        ./git.nix
-    ];
+  imports = [
+    ./environment.nix
+    ./packages.nix
+    ./git.nix
+  ];
 }

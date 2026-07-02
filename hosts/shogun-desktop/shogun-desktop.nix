@@ -1,18 +1,17 @@
-
 # Desktop system config
 
-{ config, lib, pkgs, ... }: 
+{ config, lib, pkgs, ... }:
 {
-	imports = [
-		./hardware-configuration.nix
-		./modules
-	];
+  imports = [
+    ./hardware-configuration.nix
+    ./modules
+  ];
 
-	system.tools.nixos-option.enable = true;
+  system.tools.nixos-option.enable = true;
 
-	console = {
-		useXkbConfig = true;
-	};
+  console = {
+    useXkbConfig = true;
+  };
 
-    system.stateVersion = "24.11";
+  system.stateVersion = "24.11";
 }
