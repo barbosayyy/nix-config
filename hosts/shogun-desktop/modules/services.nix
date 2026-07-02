@@ -19,5 +19,11 @@
       capSysAdmin = true;
       openFirewall = true;
     };
+
+    displayManager = {
+      ly = {
+          enable = true;
+      };
+    };
   };
 }

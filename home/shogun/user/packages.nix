@@ -1,8 +1,8 @@
-{ config, pkgs, unstable, ... }:
+{ config, pkgs, ... }:
 
 {
   home.packages = with pkgs; [
-    neofetch
+    fastfetch
     vscode
     firefox
     vesktop
