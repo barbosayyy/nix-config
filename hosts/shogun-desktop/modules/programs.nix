@@ -20,15 +20,15 @@
 
     appimage.enable = true;
 
-    hyprland = {
-      enable = true;
-      xwayland.enable = true;
-      portalPackage = pkgs.xdg-desktop-portal-hyprland;
-    };
+    # hyprland = {
+    #   enable = true;
+    #   xwayland.enable = true;
+    #   portalPackage = pkgs.xdg-desktop-portal-hyprland;
+    # };
 
-    thunar = {
-      enable = true;
-    };
+    niri.enable = true;
+
+    thunar.enable = true;
 
     git.enable = true;
   };

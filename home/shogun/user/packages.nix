@@ -5,12 +5,13 @@
     fastfetch
     vscode
     firefox
-    vesktop
     wineWowPackages.waylandFull
     winetricks
     obsidian
     libreoffice
     prismlauncher
     spotify
+    (discord.override {withVencord = true;})
+    xwayland-satellite
   ];
 }
